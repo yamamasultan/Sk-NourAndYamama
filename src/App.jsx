@@ -1,6 +1,6 @@
 import { useEffect } from "react";
 import "./App.css";
-import AppRoutes from "./routes/AppRoutes";
+import AppRoute from "./routes/AppRoutes";
 import { useThemeStore } from "./store/useThemeStore";
 
 export default function App() {
@@ -19,7 +19,7 @@ export default function App() {
         color: "var(--text-primary)",
       }}
     >
-      <AppRoutes />
+      <AppRoute />
     </div>
   );
 }

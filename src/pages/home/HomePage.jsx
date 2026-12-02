@@ -1,10 +1,9 @@
+import HeroSection from "./components/HeroSection";
 
-function HomePage() {
+export default function HomePage() {
   return (
-    <main>
-      <h1>مرحباً بك في SKILLINK</h1>
+    <main className="w-full">
+      <HeroSection />
     </main>
   );
 }
-
-export default HomePage;

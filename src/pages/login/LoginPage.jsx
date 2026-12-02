@@ -1,10 +1,7 @@
-
-function HomePage() {
+export default function LoginPage() {
   return (
-    <main>
-      <h1>مرحباً بك في SKILLINK</h1>
-    </main>
+    <div>
+      {/* محتوى صفحة تسجيل الدخول */}
+    </div>
   );
 }
-
-export default HomePage;
