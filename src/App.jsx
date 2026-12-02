@@ -1,6 +1,9 @@
+
 import { useEffect } from "react";
 import "./App.css";
 import AppRoute from "./routes/AppRoutes";
+import AuthLayout from "./layouts/AuthLayout";
+import RegisterPage from "./pages/register/RegisterPage";
 import { useThemeStore } from "./store/useThemeStore";
 
 export default function App() {
@@ -20,6 +23,9 @@ export default function App() {
       }}
     >
       <AppRoute />
+      <AuthLayout>
+        <RegisterPage />
+      </AuthLayout>
     </div>
   );
 }
