@@ -7,9 +7,7 @@ export default function App() {
   const initTheme = useThemeStore((state) => state.initTheme);
 
   useEffect(() => {
-    if (typeof initTheme === "function") {
-      initTheme();
-    }
+    initTheme();
   }, [initTheme]);
 
   return (
