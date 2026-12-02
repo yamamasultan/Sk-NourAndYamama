@@ -1,16 +1,13 @@
 import { useEffect } from "react";
 import "./App.css";
-import AuthLayout from "./layouts/AuthLayout";
-import LoginPage from "./pages/Login/LoginPage";
+import AppRoutes from "./routes/AppRoutes";
 import { useThemeStore } from "./store/useThemeStore";
 
 export default function App() {
   const initTheme = useThemeStore((state) => state.initTheme);
 
   useEffect(() => {
-    if (typeof initTheme === "function") {
-      initTheme();
-    }
+    initTheme();
   }, [initTheme]);
 
   return (
@@ -22,9 +19,7 @@ export default function App() {
         color: "var(--text-primary)",
       }}
     >
-      <AuthLayout>
-        <LoginPage />
-      </AuthLayout>
+      <AppRoutes />
     </div>
   );
 }
