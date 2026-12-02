@@ -1,7 +1,8 @@
+
 import { useEffect } from "react";
 import "./App.css";
 import AuthLayout from "./layouts/AuthLayout";
-import LoginPage from "./pages/Login/LoginPage";
+import RegisterPage from "./pages/register/Registerpage";
 import { useThemeStore } from "./store/useThemeStore";
 
 export default function App() {
@@ -23,7 +24,7 @@ export default function App() {
       }}
     >
       <AuthLayout>
-        <LoginPage />
+        <RegisterPage />
       </AuthLayout>
     </div>
   );
