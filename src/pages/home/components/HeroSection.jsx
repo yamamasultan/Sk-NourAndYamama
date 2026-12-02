@@ -6,7 +6,7 @@ export default function HeroSection() {
   return (
     <section
       aria-label="القسم الرئيسي - تبادل المهارات"
-      className="relative w-full overflow-hidden"
+      className="relative w-full overflow-hidden  shadow-[0_14px_34px_rgba(55,48,170,0.10)] mb-6"
       style={{
         paddingTop: "var(--section-padding-y)",
         paddingBottom: "var(--section-padding-y)",
@@ -14,9 +14,10 @@ export default function HeroSection() {
           "linear-gradient(180deg, var(--surface-elevated) 0%, var(--bg-neutral) 60%, color-mix(in srgb, var(--secondary-blue) 32%, var(--bg-neutral)) 100%)",
       }}
     >
+      {/* تأثير الضباب الأزرق الخلفي المطابق للصورة */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -bottom-24 -left-24 w-96 h-96 rounded-full blur-3xl opacity-45"
+        className="pointer-events-none absolute -bottom-32 -left-32 w-[600px] h-[400px] rounded-full blur-3xl opacity-60"
         style={{ backgroundColor: "var(--secondary-blue)" }}
       />
 
@@ -31,7 +32,9 @@ export default function HeroSection() {
           </div>
         </div>
 
-        <HeroStatsBar />
+        <div className="mt-12">
+          <HeroStatsBar />
+        </div>
       </div>
     </section>
   );
