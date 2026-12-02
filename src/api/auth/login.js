@@ -2,10 +2,9 @@ import { api } from "../axios";
 
 export const loginUser = async (userData) => {
   const payload = {
-    email: userData.email?.trim(),
+    email: userData.email?.trim().toLowerCase(),
     password: userData.password,
-    ...(userData.remember !== undefined ? { remember: Boolean(userData.remember) } : {}),
-    ...(userData.couponCode?.trim() ? { coupon_code: userData.couponCode.trim() } : {}),
+    remember: Boolean(userData.remember),
   };
 
   const response = await api.post("/auth/login", payload);

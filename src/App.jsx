@@ -1,7 +1,7 @@
 import { useEffect } from "react";
 import "./App.css";
 import AuthLayout from "./layouts/AuthLayout";
-import LoginPage from "./pages/Login/LoginPage";
+import LoginPage from "./pages/login/LoginPage";
 import { useThemeStore } from "./store/useThemeStore";
 
 export default function App() {
