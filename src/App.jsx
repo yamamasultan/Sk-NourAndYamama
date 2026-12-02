@@ -1,7 +1,6 @@
 import { useEffect } from "react";
 import "./App.css";
-import AuthLayout from "./layouts/AuthLayout";
-import LoginPage from "./pages/Login/LoginPage";
+import AppRoute from "./routes/AppRoutes";
 import { useThemeStore } from "./store/useThemeStore";
 
 export default function App() {
@@ -22,9 +21,7 @@ export default function App() {
         color: "var(--text-primary)",
       }}
     >
-      <AuthLayout>
-        <LoginPage />
-      </AuthLayout>
+      <AppRoute />
     </div>
   );
 }
